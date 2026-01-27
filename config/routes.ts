@@ -1,4 +1,6 @@
-﻿export default [
+﻿import component from "@/locales/en-US/component";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -29,6 +31,12 @@
 		name: 'About',
 		component: './TienIch/GioiThieu',
 		hideInMenu: true,
+	},
+	{
+		path: '/product',
+		name: 'Quản lý sản phẩm',
+		icon: 'ShopOutlined',
+		component: './ProductManagement',
 	},
 	{
 		path: '/random-user',
