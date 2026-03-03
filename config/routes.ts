@@ -1,4 +1,5 @@
 ﻿import component from "@/locales/en-US/component";
+import path from "node:path";
 
 export default [
 	{
@@ -36,8 +37,22 @@ export default [
 		path: '/product',
 		name: 'Quản lý sản phẩm',
 		icon: 'ShopOutlined',
-		component: './ProductManagement',
+		component: './QuanLySanPham',
 	},
+	{
+		path: '/trochoi',
+		name: 'Trò chơi',
+		icon: 'PlayCircleOutlined',
+		component: './TroChoi',
+	},
+	{
+		path: '/study',
+		name: 'quản lý học tập',
+		component: './QuanLyHocTap',
+		icon: 'BookOutlined',	
+
+	},
+	
 	{
 		path: '/random-user',
 		name: 'RandomUser',
@@ -87,6 +102,7 @@ export default [
 		layout: false,
 		hideInMenu: true,
 	},
+
 	{
 		path: '/',
 	},
