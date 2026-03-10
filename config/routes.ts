@@ -52,6 +52,18 @@ export default [
 		icon: 'BookOutlined',	
 
 	},
+	{
+		path: '/oan-tu-ti',
+		name: 'Oẳn tù tì',
+		icon: 'ScissorOutlined',
+		component: './OanTuTi',
+	},
+	{
+		path: '/bmi-calculator',
+		name: 'Ngân hàng câu hỏi',
+		icon:  'QuestionCircleOutlined',
+		component: './NganHangCauHoi',
+	},
 	
 	{
 		path: '/random-user',
