@@ -59,11 +59,17 @@ export default [
 		component: './OanTuTi',
 	},
 	{
-		path: '/bmi-calculator',
-		name: 'Ngân hàng câu hỏi',
-		icon:  'QuestionCircleOutlined',
-		component: './NganHangCauHoi',
+		path: '/dat-lich',
+		name: 'Đặt lịch hẹn',
+		icon: 'CalendarOutlined',
+		component: './Booking',
 	},
+	// {
+	// 	path: '/dat-lich',
+	// 	name: 'Đặt lịch hẹn',
+	// 	icon: 'CalendarOutlined',
+	// 	component: './DatLich',
+	// },
 	
 	{
 		path: '/random-user',
