@@ -64,6 +64,12 @@ export default [
 		icon: 'CalendarOutlined',
 		component: './Booking',
 	},
+	{
+		path: '/quan-ly-so',
+		name: 'Counter',
+		icon: 'PlusOutlined',
+		component: './QuanLySo',
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
