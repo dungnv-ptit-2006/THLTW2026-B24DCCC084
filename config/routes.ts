@@ -70,6 +70,12 @@ export default [
 		icon: 'PlusOutlined',
 		component: './QuanLySo',
 	},
+	{
+		path: '/cau-lac-bo',
+		name: 'Câu lạc bộ',
+		icon: 'TeamOutlined',
+		component: './CauLacBo',
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
