@@ -76,6 +76,12 @@ export default [
 		icon: 'TeamOutlined',
 		component: './CauLacBo',
 	},
+	{
+		path: '/ke-hoach-du-lich',
+		name: 'Kế hoạch du lịch',
+		icon: 'CompassOutlined',
+		component: './KeHoachDuLich',
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
