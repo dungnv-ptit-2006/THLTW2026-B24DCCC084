@@ -82,6 +82,12 @@ export default [
 		icon: 'CompassOutlined',
 		component: './KeHoachDuLich',
 	},
+	{
+		path: '/quan-ly-khoa-hoc',
+		name: 'Quản lý khóa học',
+		icon: 'BookOutlined',
+		component: './QuanLyKhoaHoc',
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
