@@ -88,6 +88,12 @@ export default [
 		icon: 'BookOutlined',
 		component: './QuanLyKhoaHoc',
 	},
+	{
+		path: '/blog-ca-nhan',
+		name: 'Blog Cá Nhân',
+		icon: 'EditOutlined',
+		component: './BlogCaNhan',
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
