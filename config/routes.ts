@@ -94,6 +94,13 @@ export default [
 		icon: 'EditOutlined',
 		component: './BlogCaNhan',
 	},
+	{
+		path: '/fitnessapp',
+		name: 'FitnessApp',
+		icon: 'HeartOutlined',
+		component: './FitnessApp',
+		
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
