@@ -101,6 +101,12 @@ export default [
 		component: './FitnessApp',
 		
 	},
+	{
+		path: '/quan-ly-cong-viec',
+		name: 'Quản lý công việc',
+		icon: 'CheckSquareOutlined',
+		component: './QuanLyCongViec',
+	},
 	// {
 	// 	path: '/dat-lich',
 	// 	name: 'Đặt lịch hẹn',
